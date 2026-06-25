@@ -1,0 +1,6 @@
+{
+  "name": "CasaInvest AI",
+  "description": "AI-powered Casablanca Stock Market investment insights and portfolio management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
